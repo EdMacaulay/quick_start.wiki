@@ -4,6 +4,7 @@ This wiki is aimed at someone who is new to coding and cosmology, who is looking
 
 **Coding**
 We will mainly be coding in Python.  If you are not very familiar with Python, try working through these topics and links:
+
 https://github.com/EdMacaulay/quick_start/wiki/Coding-Topics-and-Links
 
 **Cosmology**
