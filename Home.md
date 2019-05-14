@@ -1,9 +1,9 @@
 Welcome to the quick_start wiki!
 
-This wiki is aimed at someone who is new to coding and cosmology, who is looking to start a new project.  It's split into two main topics (with some overlap): coding, and cosmology.  
+This wiki is aimed at someone who is new to coding and cosmology, who is looking to start a new project.  It's split into two main topics (with some overlap): coding, and cosmology.  These links are likely to become out of date! Please let me know if you find any broken links!  Please feel free to update and improve this wiki as you are using it.
 
-A collection of useful codes to get started with projects.  
+**Coding**
+We will mainly be coding in Python.  If you are not very familiar with Python, try working through these topics and links:
+https://github.com/EdMacaulay/quick_start/wiki/Coding-Topics-and-Links
 
-These links are likely to become out of date! Please let me know if you find any broken links!
-
-**Coding Topics**
+**Cosmology**
