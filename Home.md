@@ -4,6 +4,8 @@ This wiki is aimed at someone who is new to coding and cosmology, who is looking
 
 A collection of useful codes to get started with projects.  
 
+These links are likely to become out of date! Please let me know if you find any broken links!
+
 **Coding Topics**
 
 * Basic Command Line Commands
@@ -22,4 +24,16 @@ How to use Github! How to make a repo, commit changes, etc. ...
 
 * matplotlib
 
+https://www.datacamp.com/community/tutorials/python-numpy-tutorial
+
+* KDE
+
+Background:
+https://mglerner.github.io/posts/histograms-and-kernel-density-estimation-kde-2.html?p=28
+
+Python:
+https://jakevdp.github.io/blog/2013/12/01/kernel-density-estimation/
+
 * emcee
+
+https://dfm.io/emcee/current/user/line/
