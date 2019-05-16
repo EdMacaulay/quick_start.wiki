@@ -1,16 +1,16 @@
-I thought it would be useful to assemble a few notes on coding style and conventions.  The main thing here is to prioritise clarity and readability in your code over succinctness.  Some coders enjoy the challenge of writing code in as few characters as possible; please, please, do not do this here.  The savings in typing time and storage space are utterly negligible compared to the potential for lost time in confusion.  As far as possible, please try and code so that it will be comprehensible to someone who is relatively new to coding.  Here are a few specific points to note:
+I thought it would be useful to assemble a few notes on coding style and conventions.  The main thing here is to prioritise clarity and readability in your code over succinctness.  Some coders enjoy the challenge of writing code in as few characters as possible; please, please, do not do this here.    As far as possible, please try and code so that it will be comprehensible to someone who is relatively new to coding.  Here are a few specific points to note:
 
 **Use Verbose, Self Explanatory Variable Names**
 
-The time saved in 
+The savings in typing time and storage space are utterly negligible compared to the potential for lost time in confusion.  Longer, descriptive names for variables will make it much easier for other people to understand your code.
 
 **Only Write Numbers when Declaring Variables**
-This is a classic coding tip.
 
+This is a classic coding tip.  Instead of, for example:
 ```python
 x_array = np.linspace(0,100,100)
 ```
-
+it's much better to write:
 ```python
 x_min = 0.0
 x_max = 100.0
