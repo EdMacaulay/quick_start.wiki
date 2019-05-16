@@ -6,9 +6,14 @@ The savings in typing time and storage space are utterly negligible compared to 
 
 **Only Write Numbers when Declaring Variables**
 
-This is a classic coding tip.  
+This is a classic coding tip.  Suppose we wanted to calculate annual quantities from daily quantities.  We could just write:
+```python
+x_annual = 365 * x_daily
+```
+
 
 **Do not Compress Your Code**
+
 Instead of, for example:
 ```python
 x_array = np.linspace(0,100,100)
