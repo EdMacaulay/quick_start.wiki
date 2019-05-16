@@ -17,5 +17,6 @@ x_max = 100.0
 x_N = 100
 x_array=np.linspace(x_min,x_max,x_N)
 ```
+Why is this so much better? The main advantage is that in the second version, it's more self-evident what's going on.  A bonus of this approach is that it's useful to have `x_min`
 
 **Conventions**
