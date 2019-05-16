@@ -6,7 +6,10 @@ The savings in typing time and storage space are utterly negligible compared to 
 
 **Only Write Numbers when Declaring Variables**
 
-This is a classic coding tip.  Instead of, for example:
+This is a classic coding tip.  
+
+**Do not Compress Your Code**
+Instead of, for example:
 ```python
 x_array = np.linspace(0,100,100)
 ```
