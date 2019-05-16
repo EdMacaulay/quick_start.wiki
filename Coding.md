@@ -33,5 +33,6 @@ We use MCMC all the time to fit parameters.  Try working through this tutorial:
 https://dfm.io/emcee/current/user/line/
 
 **Latex and Overleaf**
+
 We use Latex for writing papers.  Overleaf is a brilliant browser-based latex editor.
 https://www.overleaf.com/
