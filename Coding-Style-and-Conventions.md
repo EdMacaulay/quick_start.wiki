@@ -10,7 +10,11 @@ This is a classic coding tip.  Suppose we wanted to calculate annual quantities 
 ```python
 x_annual = 365 * x_daily
 ```
-
+What's wrong with this?  Well, to start, there are closer to 365.25 days per year.  Should we use this value instead? Or should we use 365 days per year usually, and 366 days in a leap year?  If we have the value 365 written down throughout our code, we would have to go and change it every time (and if we missed one, and weren't consistent, we could really run into problems).  Or what about on different planets, where there are different numbers of days per year?  It's far better to write:
+```python
+days_per_year = 365.0
+x_annual = days_per_year * x_daily
+```
 
 **Do not Compress Your Code**
 
