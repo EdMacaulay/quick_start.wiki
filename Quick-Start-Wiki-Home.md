@@ -8,6 +8,11 @@ We will mainly be coding in Python.  If you are not very familiar with Python, t
 
 https://github.com/EdMacaulay/quick_start/wiki/Coding
 
+If you are going to be coding for this repo, please try and follow these coding style and conventions:
+
+https://github.com/EdMacaulay/quick_start/wiki/Coding-Style-and-Conventions
+
+
 **Cosmology**
 
 We are very fortunate to have a plethora of superb resources for learning and doing cosmology.  This page contains links to cosmology tutorials, cosmology codes, and data resources.
