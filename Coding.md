@@ -7,7 +7,7 @@ https://www.codecademy.com/learn/learn-the-command-line
 
 **Github**
 
-How to use Github! How to make a repo, commit changes, etc. ... This is a useful website: https://www.codecademy.com/courses/learn-git/articles/f1-u3-git-setup
+How to use Github! How to make a repo, commit changes, etc. ... This is a useful website to learn Git: https://www.codecademy.com/courses/learn-git/articles/f1-u3-git-setup
 
 **numpy**
 
