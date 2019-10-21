@@ -12,6 +12,12 @@ If you are going to be coding for this repo, please try and follow these coding 
 
 https://github.com/EdMacaulay/quick_start/wiki/Coding-Style-and-Conventions
 
+These astropy tutorials are great for familiarizing yourself with the handling of FITS files in python as well as becoming accustomed to the layout of astronomical data.
+
+http://learn.astropy.org/rst-tutorials/FITS-tables.html?highlight=filtertutorials
+
+http://learn.astropy.org/rst-tutorials/FITS-images.html?highlight=filtertutorials
+
 
 **Cosmology**
 
