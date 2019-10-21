@@ -36,3 +36,8 @@ https://dfm.io/emcee/current/user/line/
 
 We use Latex for writing papers.  Overleaf is a brilliant browser-based latex editor.
 https://www.overleaf.com/
+
+**DataQuest**
+
+Online tutorials for learning Python. First few chapters are free, and are probably all that we need to know for now.
+https://www.dataquest.io/
