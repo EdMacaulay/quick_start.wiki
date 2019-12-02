@@ -2,3 +2,6 @@ REU's, or Research Experience for Undergraduates, is a term that you'll hear a l
 
 National Science Foundation REU search mechanism:
 https://www.nsf.gov/crssprgm/reu/reu_search.jsp
+
+Juan's List of Summer Research Opportunities for Undergraduates:
+http://astronomy.mnstate.edu/cabanela/research/reulist.php
