@@ -45,5 +45,4 @@ https://www.dataquest.io/
 **Textbooks**
 
 _A Student's Guide to Python for Physical Modeling_ by Kinder & Nelson
-A tutorial on the basics of the Python programming language.
 Free PDF Download: https://www.academia.edu/37299222/A_Student_s_Guide_to_Python_for_Physical_Modeling
